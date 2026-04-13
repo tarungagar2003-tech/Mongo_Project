@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MongoDB UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+  <h1>📦 Product Manager</h1>
+
+  <div class="form">
+    <input type="number" id="id" placeholder="Product ID">
+    <input type="text" id="name" placeholder="Product Name">
+    <input type="number" id="price" placeholder="Price">
+    <select id="plan">
+      <option value="free">Free</option>
+      <option value="pro">Pro</option>
+      <option value="enterprise">Enterprise</option>
+    </select>
+    <button onclick="addProduct()">Add Product</button>
+  </div>
+
+  <div class="actions">
+    <button onclick="showProducts()">Show Products</button>
+    <button onclick="undo()">Undo Delete</button>
+    <button onclick="redo()">Redo Delete</button>
+  </div>
+
+  <h2>Total Products: <span id="count">0</span></h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Plan</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
